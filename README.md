@@ -125,10 +125,10 @@ The warning part runs only on the glasses. No phone, no internet and no AI are n
 |---|---|---|
 | <img src="docs/icons/play.svg" width="22"> | **Move by move** | 466 animations with Play, Back, Next and Slow. Click any line in the list to jump to it. |
 | <img src="docs/icons/box.svg" width="22"> | **Parts box** | A 3D tray with everything you need. Tick a part and it turns from a ghost into the real thing. Copy a shopping list of what is missing. |
-| <img src="docs/icons/link.svg" width="22"> | **All links** | Every connection in the right order: take, from, to. Press Show to see one. |
+| <img src="docs/icons/link.svg" width="22"> | **All links** | Under every step: all connections of this part, in the right order. Press Show to see one. |
 | <img src="docs/icons/window.svg" width="22"> | **Arduino clicks** | A drawing of the app with a moving mouse, from the first install to Done uploading. |
 | <img src="docs/icons/iron.svg" width="22"> | **Soldering** | The same circuit again on a small board, seen from the top and from under. |
-| <img src="docs/icons/code.svg" width="22"> | **Programs** | What each one does, its pins, what to connect first, what you can change, and a Copy button. |
+| <img src="docs/icons/code.svg" width="22"> | **Code inside the build** | You reach a program exactly when you need it, inside its step: what it does, its pins, what you can change, and a Copy button. |
 | <img src="docs/icons/check.svg" width="22"> | **Tests** | After every module, then a real life part: walls, glass doors, sun, heat, daily use. |
 | <img src="docs/icons/phone.svg" width="22"> | **Any screen** | Phone, tablet and computer. Light and dark. Turn and zoom the 3D scene with a finger or a mouse. |
 
@@ -147,8 +147,8 @@ The warning part runs only on the glasses. No phone, no internet and no AI are n
     <td width="50%"><a href="https://mrlemonoff.github.io/blind-glasses-build-guide/#step-imu"><img src="docs/screenshots/build.png" alt="A hand pushes a black wire on the GND pin of the motion sensor"></a><p align="center">Connect the motion sensor</p></td>
   </tr>
   <tr>
-    <td><a href="https://mrlemonoff.github.io/blind-glasses-build-guide/#links"><img src="docs/screenshots/links.png" alt="The finished breadboard and the list of all links"></a><p align="center">All links, in order</p></td>
-    <td><a href="https://mrlemonoff.github.io/blind-glasses-build-guide/#code"><img src="docs/screenshots/code.png" alt="The programs page with the pins of the final program"></a><p align="center">Programs and their pins</p></td>
+    <td><a href="https://mrlemonoff.github.io/blind-glasses-build-guide/#step-us"><img src="docs/screenshots/links.png" alt="The ultrasonic sensor and the list of all links of this part"></a><p align="center">All links of a part, under the step</p></td>
+    <td><a href="https://mrlemonoff.github.io/blind-glasses-build-guide/#step-buzztest"><img src="docs/screenshots/code.png" alt="The step that tests the motors, with its program and a Copy button"></a><p align="center">The program is inside the step</p></td>
   </tr>
   <tr>
     <td><a href="https://mrlemonoff.github.io/blind-glasses-build-guide/#step-pleft"><img src="docs/screenshots/solder.png" alt="Soldering a blue wire from D12 to B12 under the board"></a><p align="center">Solder the final board</p></td>
@@ -209,7 +209,7 @@ The [parts page](https://mrlemonoff.github.io/blind-glasses-build-guide/#parts) 
 | **D8** | Talk button |
 | **D9** | SOS button |
 
-Every hole and every wire is on the [All links page](https://mrlemonoff.github.io/blind-glasses-build-guide/#links) and in [`guide/wiring.js`](guide/wiring.js).
+Every hole and every wire is in the [build steps](https://mrlemonoff.github.io/blind-glasses-build-guide/#step-rails) and in [`guide/wiring.js`](guide/wiring.js).
 
 ## Programs
 
@@ -223,7 +223,7 @@ Every hole and every wire is on the [All links page](https://mrlemonoff.github.i
 | [`test6_camera`](code/test6_camera) | A photo on your phone, no app needed |
 | [`glasses`](code/glasses) | The final program. Everything together |
 
-You need the Arduino IDE with **esp32 by Espressif Systems 3.3.13** (not 4.x), and the libraries **STM32duino VL53L8CX** and **OV5640 Auto Focus for ESP32 Camera**. The guide shows how to install them, click by click.
+Each program is inside the step where you need it, so you never leave the build. You need the Arduino IDE with **esp32 by Espressif Systems 3.3.13** (not 4.x), and the libraries **STM32duino VL53L8CX** and **OV5640 Auto Focus for ESP32 Camera**. The guide shows how to install them, click by click.
 
 ### You can change
 
@@ -284,7 +284,7 @@ guide/
   scene.js            3D stage
   play.js             animation player
   screen.js           Arduino app and phone drawings
-  app.js              panel, tabs, ticks
+  app.js              parts, build steps, programs, ticks
   code.js             copy of the programs, shown in the page
 code/                 programs for the XIAO
 docs/                 pictures

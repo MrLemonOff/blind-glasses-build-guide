@@ -4,7 +4,7 @@ let frame, cur, W0 = 860, H0 = 540, html = "", pos = {x:430, y:270}, focus = nul
 box.innerHTML = '<div class="fr"><div class="in"></div><div class="mcur"></div></div>'; frame = box.querySelector(".fr"); const inner = box.querySelector(".in"); cur = box.querySelector(".mcur");
 const row = (k, t, r = "", x = "") => `<div class="mi ${x}" data-k="${k}"><span>${t}</span><span>${r}</span></div>`, sep = "<hr>";
 const ICON = {ok:"M4 11l5 5L18 6", up:"M4 11h13M12 5l6 6-6 6", bug:"M11 4v14M5 8h12M5 14h12", dir:"M3 6h6l2 2h8v10H3z", board:"M4 4h14v14H4zM8 8h6v6H8z", libs:"M4 4v14M8 4v14M12 4l5 14", find:"M10 4a6 6 0 100 12 6 6 0 000-12M14.5 14.5L19 19"}, ic = n => `<svg viewBox="0 0 22 22" width="22" height="22"><path d="${ICON[n]}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const NEWCODE = "void setup() {\n  // put your setup code here, to run once:\n\n}\n\nvoid loop() {\n  // put your main code here, to run repeatedly:\n\n}";
+const NEWCODE = "void setup() {\n\n\n}\n\nvoid loop() {\n\n\n}";
 const code = s => { let t = s.code == "new" ? NEWCODE : CODE[s.code] || ""; const L = t.split("\n").slice(0, 26); return L.map((l, i) => { let h = esc(l).replace(/(\/\/.*)$/, "<i>$1</i>"); if (l.includes("change-me-123")) h = `<mark>const char* WIFI_PASS = "<b data-k="pass">${esc(s.pass || "change-me-123")}</b>";</mark>`; return `<div><u>${i + 1}</u>${h || " "}</div>`; }).join(""); };
 const ide = s => { const b = s.board ? "XIAO_ESP32S3" : "Select Board";
   const menus = {file:row("i-new", "New Sketch", "Ctrl+N") + row("i-open", "Open...", "Ctrl+O") + row("", "Sketchbook", "&gt;") + row("", "Examples", "&gt;") + sep + row("", "Save", "Ctrl+S") + sep + row("i-pref", "Preferences...", "Ctrl+Comma"),
