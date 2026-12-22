@@ -121,7 +121,7 @@ The warning part runs only on the glasses. No phone, no internet and no AI are n
 
 ## Features
 
-| | Feature | What you get |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Feature | What you get |
 |---|---|---|
 | <img src="docs/icons/play.svg" width="22"> | **Move by move** | 466 animations with Play, Back, Next and Slow. Click any line in the list to jump to it. |
 | <img src="docs/icons/box.svg" width="22"> | **Parts box** | A 3D tray with everything you need. Tick a part and it turns from a ghost into the real thing. Copy a shopping list of what is missing. |
@@ -261,8 +261,8 @@ A little for the cables, and more for the final board. All of it is animated.
 **Does it send my photos or data anywhere?**
 No. The glasses have their own Wi-Fi, and only a phone with your password can open the photo page. The guide saves your ticks only in your browser.
 
-**Can I print the guide or use it offline?**
-Offline yes: download the project and open `guide/index.html`.
+**Can I use it offline?**
+Yes. Download the project and open `guide/index.html`.
 
 **Which browser?**
 A current Chrome, Edge, Firefox or Safari. Without 3D you still see all steps, links and programs as text.
